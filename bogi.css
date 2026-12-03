@@ -1,0 +1,31 @@
+/* bogi.css — Diseño del chat Bogi. Usa los colores del tema activo.
+   Depende de style.css: variables (:root) y animaciones "rise" y "tw". */
+.bogi-btn{position:fixed;right:20px;bottom:92px;z-index:var(--capa-bogi-boton);height:54px;padding:0 22px 0 14px;border-radius:999px;border:2px solid var(--sun);background:var(--moss);color:var(--sun);cursor:pointer;display:flex;align-items:center;gap:8px;box-shadow:0 8px 22px rgba(0,0,0,.3);transition:transform .2s}
+.bogi-btn:hover{transform:translateY(-2px)}.bogi-btn svg{width:28px;height:28px}
+.bogi-lbl{color:#fff;font:500 1.45rem/1 'Cormorant Garamond',serif;letter-spacing:.01em}
+.bogi-nudge{position:fixed;right:20px;bottom:156px;z-index:var(--capa-bogi-boton);background:var(--paper);color:var(--ink);padding:10px 16px;border-radius:16px 16px 4px 16px;font:500 .88rem 'DM Sans',sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.22);cursor:pointer;animation:rise .6s ease both}
+.bogi-panel{position:fixed;right:20px;bottom:156px;z-index:var(--capa-bogi-panel);width:min(380px,calc(100vw - 28px));height:min(540px,calc(100svh - 260px));min-height:340px;display:none;flex-direction:column;background:var(--paper);border-radius:22px;overflow:hidden;box-shadow:0 24px 60px -12px rgba(0,0,0,.45);border:1px solid rgba(0,0,0,.08);font-family:'DM Sans',sans-serif;color:var(--ink)}
+.bogi-panel.on{display:flex;animation:rise .35s ease both}
+.bogi-head{background:var(--forest);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.bogi-head .av{width:38px;height:38px;border-radius:50%;background:var(--moss);color:var(--sun);display:grid;place-items:center;flex:none}
+.bogi-head .av svg{width:22px;height:22px}
+.bogi-head b{display:block;font:500 1.3rem/1 'Cormorant Garamond',serif}
+.bogi-head small{opacity:.75;font-size:.76rem}
+.bogi-x{margin-left:auto;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;font-size:1.4rem;line-height:1;cursor:pointer;flex:none}
+.bogi-x:hover{background:rgba(255,255,255,.28)}
+.bogi-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.bogi-m{max-width:86%;padding:10px 14px;border-radius:16px;font-size:.92rem;line-height:1.5;white-space:pre-line}
+.bogi-m.bot{background:#fff;border:1px solid rgba(0,0,0,.07);border-bottom-left-radius:4px;align-self:flex-start}
+.bogi-m.me{background:var(--moss);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.bogi-dots{display:flex;gap:4px;padding:14px}.bogi-dots i{width:7px;height:7px;border-radius:50%;background:var(--fern);animation:tw 1s infinite}
+.bogi-dots i:nth-child(2){animation-delay:.2s}.bogi-dots i:nth-child(3){animation-delay:.4s}
+.bogi-chips{display:flex;flex-wrap:wrap;gap:8px}
+.bogi-chips button,.bogi-act{font:500 .84rem 'DM Sans',sans-serif;padding:8px 14px;border-radius:999px;border:1px solid var(--fern);background:transparent;color:var(--moss);cursor:pointer;text-decoration:none;transition:background .2s}
+.bogi-chips button:hover{background:var(--mint)}
+.bogi-act{display:inline-flex;align-items:center;gap:8px;align-self:flex-start}
+.bogi-act.bogi-wa{background:var(--whatsapp);border-color:var(--whatsapp);color:#fff;font-weight:600}
+.bogi-act svg{width:16px;height:16px}
+.bogi-form{display:flex;gap:8px;padding:12px;border-top:1px solid rgba(0,0,0,.08);background:#fff}
+.bogi-form input{flex:1;min-width:0;border:1px solid rgba(0,0,0,.18);border-radius:999px;padding:10px 16px;font:.92rem 'DM Sans',sans-serif;background:var(--paper);color:var(--ink)}
+.bogi-form button{border:0;border-radius:999px;background:var(--moss);color:#fff;padding:0 18px;font:600 .88rem 'DM Sans',sans-serif;cursor:pointer}
+@media(max-width:480px){.bogi-panel{right:14px;bottom:156px;height:calc(100svh - 250px)}.bogi-nudge{display:none}}
