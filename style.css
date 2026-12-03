@@ -111,7 +111,7 @@ nav.scrolled{background:rgba(16,38,26,.88)}
 
 /* Sendero */
 .stats{display:flex;gap:44px;margin:28px 0}
-.stats b{display:block;font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:500;color:var(--fern);line-height:1}
+.stats b{display:block;font-family:'Cormorant Garamond',serif;font-size:xx-large;font-weight:500;color:var(--fern);line-height:1}
 .stats span{font-size:.9rem;color:var(--lead)}
 .sgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);margin-top:20px;align-items:start}
 .sgrid>div>img{border-radius:var(--r);width:100%}
